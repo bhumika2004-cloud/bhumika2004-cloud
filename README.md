@@ -1,6 +1,6 @@
 # Hi there, I'm Bhumika Khadka 👋
 
-**Computer Science Student | Data Analyst & Developer**
+**Computer Science Student 
 
 I'm a B.S. in Computer Science student (Minor in Information Systems) at **East Central University** (`GPA: 3.535`), passionate about turning messy, real-world datasets into clear, actionable insights and building interactive web tools.
 
