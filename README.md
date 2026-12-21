@@ -1,71 +1,60 @@
-# Hi there, I'm Bhumika Khadka 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=170&section=header&text=Bhumika%20Khadka&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=Computer%20Science%20%7C%20Data%20%26%20Software&descAlignY=58&descSize=16" width="100%" alt="Bhumika Khadka banner"/>
 
-**Computer Science Student 
+### Hi, I'm Bhumika 👋
 
-I'm a B.S. in Computer Science student (Minor in Information Systems) at **East Central University** (`GPA: 3.535`), passionate about turning messy, real-world datasets into clear, actionable insights and building interactive web tools.
+Computer Science student at **East Central University** (minor in Information Systems, **GPA 3.535**, graduating **December 2027**). I build software and data projects with Python, SQL, and the web, and I'm looking for **software engineering and data analytics internships**.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-bhumika2004--cloud.github.io-000000?style=for-the-badge&logo=githubpages&logoColor=white)](https://bhumika2004-cloud.github.io/Bhumika-portfolio) [![LinkedIn](https://img.shields.io/badge/LinkedIn-bhumika--khadka-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bhumika-khadka) [![Email](https://img.shields.io/badge/Email-khadkabhumika09%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khadkabhumika09@gmail.com)
-
----
-
-### 👩‍💻 About Me
-
-* 🎓 **Education:** B.S. in Computer Science, Minor in Information Systems at **East Central University** *(Expected Dec 2027)*
-* 🏆 **Honors:** Dean's List • President's Honor Roll (Spring 2026) • Alpha Chi National Honor Society • International Tuition Grant Recipient (\$10,000/yr)
-* 📊 **Experience:** Former Market Research & Data Analyst Intern at **Global Opportunities Nepal**, where I analyzed US student visa data, built data visualizations, automated summary reports, and helped place 50+ students at recommended universities.
-* 🚀 **Current Focus:** Data cleaning, SQL querying, interactive dashboards with Streamlit, and full-stack web development.
+[![Portfolio](https://img.shields.io/badge/Portfolio-7A4BA0?style=for-the-badge&logo=githubpages&logoColor=white)](https://bhumika2004-cloud.github.io/Bhumika-portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-A7D8FF?style=for-the-badge&logo=linkedin&logoColor=333333)](https://www.linkedin.com/in/bhumika-khadka)
+[![Email](https://img.shields.io/badge/Email-C8A2C8?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khadkabhumika09@gmail.com)
 
 ---
 
-### 🛠️ Tech Stack & Skills
+### 🌸 Featured projects
 
-**Languages** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-
-**Data Analysis, Visualization & Automation** ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white) `openpyxl` • `python-docx` • `Data Cleaning & Validation`
-
-**Databases** ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white) `Oracle APEX` • `Microsoft Access`
-
-**Developer Tools & Cloud** ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white) ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
+| Project | What it is | Links |
+|---|---|---|
+| **PCOS Risk Factor Analysis** | Cleaned and analyzed a public Kaggle dataset of 541 patient records with pandas and SQL, comparing 177 patients with PCOS to 364 without. Caught extreme outliers that had created false hormone differences. | [Code & findings](https://github.com/bhumika2004-cloud/PCOS_Risk_Factor_Analysis) |
+| **Interactive PCOS Health Dashboard** | Streamlit dashboard with sidebar filters for age, BMI, symptoms, and patient group that update metrics and charts in real time. Reuses the cleaning from the analysis so the numbers match. | [Live app](https://pcos-explorer.streamlit.app) · [Code](https://github.com/bhumika2004-cloud/pcos-dashboard) |
+| **Personal Portfolio Website** | Responsive multi-page portfolio built with HTML and CSS, hosted on GitHub Pages. Won Best Beginner Build in the Programiz March Challenge. | [Site](https://bhumika2004-cloud.github.io/Bhumika-portfolio/) · [Code](https://github.com/bhumika2004-cloud/Bhumika-portfolio) |
 
 ---
 
-### 📌 Featured Projects
+### 💼 Experience
 
-#### 1. [Interactive PCOS Health Dashboard](#) *(Dec 2026 – Present)*
-
-* Built and deployed a live **Streamlit** web app for exploring cleaned clinical and lifestyle data from 541 patient records.
-* Added real-time sidebar filters for age range, BMI bracket, and symptoms so summary metrics and charts update dynamically.
-* Organized `pandas` data processing into modular pipelines.
-* **Tech:** Python, pandas, Streamlit, Git
-
-#### 2. [PCOS Risk Factor Analysis](#) *(Nov 2026 – Dec 2026)*
-
-* Cleaned and validated a Kaggle dataset of 541 patient records in `pandas`, catching extreme outlier entries (e.g., an FSH value of 5052) that skewed hormone comparisons.
-* Verified findings across both `pandas` and **SQLite** queries (`SELECT`, `WHERE`, `GROUP BY`, `CASE`, `ORDER BY`, `JOIN`).
-* Identified key differences between patients with PCOS (177) and without (364), including BMI (25.5 vs. 23.8), AMH (7.8 vs. 4.5 ng/mL), and skin darkening (62.1% vs. 15.4%).
-* **Tech:** Python, pandas, SQL, SQLite, Matplotlib, Jupyter Notebook, Google Colab
-
-#### 3. [Personal Portfolio Website](https://bhumika2004-cloud.github.io/Bhumika-portfolio) *(Spring 2026)*
-
-* Designed and built a responsive multi-page portfolio website showcasing projects, skills, and resume with direct links to GitHub repositories.
-* 🏆 Won **Best Beginner Build** in the Programiz March Challenge (Spring 2026).
-* **Tech:** HTML, CSS, JavaScript, GitHub Pages, Git
+**Market Research & Data Analyst Intern**, Global Opportunities Nepal (May 2023 – Dec 2023)
+- Analyzed public US student visa approval data with Python (pandas, NumPy) to find factors linked to positive outcomes.
+- Built Matplotlib charts and automated reports with openpyxl and python-docx; supported application placement of 50+ students.
+- Produced study-abroad videos that grew followers by 2,000+ and reached 1,000+ views.
 
 ---
 
-### 🏅 Awards & Certifications
+### 🛠️ Tech I use
 
-* **Best Beginner Build**, Programiz March Challenge (Spring 2026) — *Personal Portfolio Website*
-* **Wall of Inspiration Feature**, Programiz (Spring 2026) — *Hatch and Hunt* (recognized for UI/UX design and originality)
-* **Pandas Certification**, Kaggle *(Dec 2026)*
-* **Microsoft Excel, Word, and Access Certifications**, McGraw Hill *(Apr–May 2026)*
+**Languages:** Python, SQL, JavaScript, HTML/CSS · **Data:** pandas, NumPy, Matplotlib, Streamlit, Excel (pivot tables, XLOOKUP, VLOOKUP) · **Databases:** SQL Server, SQLite, Oracle APEX, Microsoft Access · **Tools:** Git, GitHub, VS Code, Jupyter, Google Cloud Platform, LaTeX
+
+![Python](https://img.shields.io/badge/Python-7A4BA0?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-A7D8FF?style=flat-square&logo=postgresql&logoColor=333333)
+![JavaScript](https://img.shields.io/badge/JavaScript-C8A2C8?style=flat-square&logo=javascript&logoColor=white)
+![HTML/CSS](https://img.shields.io/badge/HTML%2FCSS-7A4BA0?style=flat-square&logo=html5&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-A7D8FF?style=flat-square&logo=pandas&logoColor=333333)
+![NumPy](https://img.shields.io/badge/NumPy-C8A2C8?style=flat-square&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-7A4BA0?style=flat-square&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-A7D8FF?style=flat-square&logo=sqlite&logoColor=333333)
+![Streamlit](https://img.shields.io/badge/Streamlit-C8A2C8?style=flat-square&logo=streamlit&logoColor=white)
+![Git](https://img.shields.io/badge/Git-7A4BA0?style=flat-square&logo=git&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-A7D8FF?style=flat-square&logo=jupyter&logoColor=333333)
+![VS Code](https://img.shields.io/badge/VS%20Code-C8A2C8?style=flat-square&logo=visualstudiocode&logoColor=white)
 
 ---
 
-### 📫 Let's Connect!
+### 🏆 Awards & honors
 
-I'm always open to collaborating on data analysis projects, web apps, or internship opportunities.
+- Best Beginner Build, Programiz March Challenge (Spring 2026), for my portfolio website
+- Wall of Inspiration Feature, Programiz (Spring 2026), for Hatch and Hunt
+- Kaggle Pandas certification (Dec 2026) · McGraw Hill Microsoft Excel, Word, and Access (Apr-May 2026)
+- Alpha Chi National Honor Society · Dean's List · President's Honor Roll (Spring 2026)
 
-* **Portfolio:** [bhumika2004-cloud.github.io/Bhumika-portfolio](https://bhumika2004-cloud.github.io/Bhumika-portfolio)
-* **LinkedIn:** [linkedin.com/in/bhumika-khadka](https://linkedin.com/in/bhumika-khadka)
-* **Email:** [khadkabhumika09@gmail.com](mailto:khadkabhumika09@gmail.com)
+---
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=90&section=footer" width="100%" alt=""/>
